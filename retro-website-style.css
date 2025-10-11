@@ -76,12 +76,12 @@ input {
 
 #fighterRight {
   position: absolute;
-  top: 150px;
+  bottom: 1px;
   right: 50px;
 }
 
 #fighterLeft {
   position: absolute;
-  top: 150px;
-  right: 50px;
+  bottom: 1px;
+  left: 50px;
 }
