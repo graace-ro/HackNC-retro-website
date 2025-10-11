@@ -7,6 +7,6 @@ button {
     color: white;
     width: 300px;
     height: 100px;
-    align: center;
+    box-align: center;
 
 }
