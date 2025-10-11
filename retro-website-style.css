@@ -53,3 +53,16 @@ input {
     font-family: myFont;
     src: url(https://www.1001fonts.com/arcadeclassic-font.html);
 }
+
+
+#coolStar1 {
+  position: absolute;
+  top: 150px;
+  left: 50px;
+}
+
+#coolStar2 {
+  position: absolute;
+  top: 150px;
+  right: 50px;
+}
