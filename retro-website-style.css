@@ -65,3 +65,21 @@ input {
   top: 150px;
   right: 50px;
 }
+
+#coins {
+  position: absolute;
+    top: 10px;
+}
+
+
+#fighterRight {
+  position: absolute;
+  top: 150px;
+  right: 50px;
+}
+
+#fighterLeft {
+  position: absolute;
+  top: 150px;
+  right: 50px;
+}
