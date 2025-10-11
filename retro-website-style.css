@@ -8,5 +8,28 @@ button {
     width: 300px;
     height: 100px;
     box-align: center;
+    font-family: "Pixelify Sans", sans-serif;
 
+<<<<<<< HEAD
+=======
+}
+
+
+#header1 {
+    font-family: "Pixelify Sans", sans-serif;
+}
+
+.all-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+
+@font-face {
+    font-family: myFont;
+    src: url(https://www.1001fonts.com/arcadeclassic-font.html);
+>>>>>>> origin
 }
