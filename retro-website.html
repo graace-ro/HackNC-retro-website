@@ -20,14 +20,16 @@
       <hl>Choose your fighter!</hl>
     </div>
     <div id="input div">
-      <input type="text" name="name" placeholder="Enter Your Name" />
+      <input id="nameInput" type="text" name="name" placeholder="Enter Your Name" />
     </div>
     <div id="button div">
       <button onclick="generateFighter()"> Generate </button>
     </div>
+    <div id="nameDisplay" style="margin-top:8px; font-size:20px;"></div>
     <div id="image div">
-      <img id="retro-image" src="" height="500px" width="500px">
+      <img id="retro-image" src="" height="500px" width="500px">  
     </div>
+    <canvas id="pixelCanvas" width="700" height="200" style="margin-top:12px; background:#111; border-radius:8px;"></canvas>
   </div>
 
 
@@ -35,9 +37,22 @@
 
   <script>
     function generateFighter() {
-      let image = document.getElementById("retro-image")
+      let image = document.getElementById("retro-image");
       image.src = "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.vecteezy.com%2Ffree-vector%2Fretro-game&psig=AOvVaw2SFwblS1QxGyxMiaMpa4Gw&ust=1760294821922000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCKiD3a7nnJADFQAAAAAdAAAAABAU"
+      const button = document.getElementById('button');
+      const input = document.getElementById('nameInput');
+      const display = document.getElementById('nameDisplay')
+      const canvas = document.getElementById('pixelCanvas');
+
+      display.textContent = name || '';
+
+      
     }
+  
+
+    button.addEventListener('click', () => {
+
+    })
   </script>
 </body>
 
