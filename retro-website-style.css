@@ -9,18 +9,40 @@ button {
     height: 100px;
     box-align: center;
     font-family: "Pixelify Sans", sans-serif;
+    font-size: 30px;
 
 }
+
+button:hover, button:focus {
+    background-color:lightgray;
+    text-decoration: none;
+  
+}
+
+input {
+    display:flex;
+    width: 250px;
+    height: 40px;
+    text-align: center;
+    
+}
+
+
+
+
 
 
 #header1 {
     font-family: "Pixelify Sans", sans-serif;
+    font-size: 50px;
 }
 
 .all-content {
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 50px;
+    gap: 20px;
     flex-direction: column;
 }
 
