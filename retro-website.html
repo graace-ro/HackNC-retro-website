@@ -25,6 +25,9 @@
     <div id="button div">
       <button onclick="generateFighter()"> Next </button>
     </div>
+    <div id="image div">
+      <img id="retro-image" src="" height="500px" width="500px">
+    </div>
   </div>
 
 
@@ -32,7 +35,8 @@
 
   <script>
     function generateFighter() {
-      alert("Here's your fighter!");
+      let image = document.getElementById("retro-image")
+      image.src = "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.vecteezy.com%2Ffree-vector%2Fretro-game&psig=AOvVaw2SFwblS1QxGyxMiaMpa4Gw&ust=1760294821922000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCKiD3a7nnJADFQAAAAAdAAAAABAU"
     }
   </script>
 </body>
