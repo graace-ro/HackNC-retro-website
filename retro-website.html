@@ -24,16 +24,19 @@
       <hl>Choose your fighter!</hl>
     </div>
     <div id="input div">
-      <input type="text" name="name" placeholder="Enter Your Name" />
+      <input id="nameInput" type="text" name="name" placeholder="Enter Your Name" />
     </div>
     <div id="button div">
       <button onclick="generateFighter()"> Generate </button>
     </div>
+    <div id="nameDisplay" style="margin-top:8px; font-size:20px;"></div>
     <div id="image div">
-      <img id="retro-image" src="" height="500px" width="500px">
+      <h1 id = "retro-name"></h1> 
+      <img id="retro-image" src="" height="500px" width="500px"> 
     </div>
     <img id = coolStar1 src="Star.jpg" alt="Pixel Star" width="500" height="250">
     <img id = coolStar2 src="Star.jpg" alt="Pixel Star" width="500" height="250">
+    <!-- <canvas id="pixelCanvas" width="700" height="200" style="margin-top:12px; background:#111; border-radius:8px;"></canvas> -->
   </div>
 
 
@@ -41,9 +44,19 @@
 
   <script>
     function generateFighter() {
-      let image = document.getElementById("retro-image")
+      let image = document.getElementById("retro-image");
       image.src = "./hacknc-ram-gif.gif"
+      const name = document.getElementById("nameInput");
+      const nameValue = name.value;
+      document.getElementById("retro-name").innerHTML = nameValue;
+
+      
     }
+  
+
+    button.addEventListener('click', () => {
+
+    })
   </script>
 </body>
 
