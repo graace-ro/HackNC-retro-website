@@ -10,8 +10,6 @@ button {
     box-align: center;
     font-family: "Pixelify Sans", sans-serif;
 
-<<<<<<< HEAD
-=======
 }
 
 
@@ -31,5 +29,12 @@ button {
 @font-face {
     font-family: myFont;
     src: url(https://www.1001fonts.com/arcadeclassic-font.html);
->>>>>>> origin
 }
+
+
+#coolStar {
+  position: absolute;
+  top: 50px;
+  left: 100px;
+}
+
