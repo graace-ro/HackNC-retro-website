@@ -32,9 +32,14 @@ button {
 }
 
 
-#coolStar {
+#coolStar1 {
   position: absolute;
-  top: 50px;
-  left: 100px;
+  top: 150px;
+  left: 50px;
 }
 
+#coolStar2 {
+  position: absolute;
+  top: 150px;
+  right: 50px;
+}
