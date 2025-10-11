@@ -43,6 +43,10 @@ input {
     flex-direction: column;
 }
 
+#retro-name{
+    font-family: "Pixelify Sans", sans-serif;
+}
+
 
 
 @font-face {
