@@ -13,18 +13,19 @@ button {
 
 }
 
-button:hover, button:focus {
-    background-color:lightgray;
+button:hover,
+button:focus {
+    background-color: lightgray;
     text-decoration: none;
-  
+
 }
 
 input {
-    display:flex;
+    display: flex;
     width: 250px;
     height: 40px;
     text-align: center;
-    
+
 }
 
 
@@ -44,8 +45,13 @@ input {
     flex-direction: column;
 }
 
-#retro-name{
+#retro-name {
     font-family: "Pixelify Sans", sans-serif;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #D92155;
+    font-size: 75px;
 }
 
 
@@ -57,31 +63,31 @@ input {
 
 
 #coolStar1 {
-  position: absolute;
-  top: 150px;
-  left: 50px;
+    position: absolute;
+    top: 150px;
+    left: 50px;
 }
 
 #coolStar2 {
-  position: absolute;
-  top: 150px;
-  right: 50px;
+    position: absolute;
+    top: 150px;
+    right: 50px;
 }
 
 #coins {
-  position: absolute;
+    position: absolute;
     top: 10px;
 }
 
 
 #fighterRight {
-  position: absolute;
-  bottom: 1px;
-  right: 50px;
+    position: absolute;
+    bottom: 1px;
+    right: 50px;
 }
 
 #fighterLeft {
-  position: absolute;
-  bottom: 1px;
-  left: 50px;
+    position: absolute;
+    bottom: 1px;
+    left: 50px;
 }
